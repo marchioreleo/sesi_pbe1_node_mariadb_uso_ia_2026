@@ -15,3 +15,6 @@ Back-end de um programa de registros de usos de IA.
 
 ### Usuario / Cadastrar
 ![usuario_cadastrar.png](usuario_cadastrar.png)
+
+### Mer/Der Conceitual
+![merderusoia.png](merderusoia.png)
